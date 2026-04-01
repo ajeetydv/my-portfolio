@@ -1,0 +1,12 @@
+
+import Image from "next/image";
+import mylogo from './images/ay.png'
+
+export default function Loading(){
+    return(
+         <>
+           <Image src={mylogo} alt="loadinglogos" width={50} height={50}/>
+           <p>Experience</p>
+         </>
+    )
+}

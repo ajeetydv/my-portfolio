@@ -1,0 +1,18 @@
+
+// interface Topicinfo{
+//     props:string,
+//     params:string
+// }
+
+ function topics(props:any){
+    const myinfo =  props.params;
+    console.log(myinfo)
+    return(
+        <>
+        <h2>Topic Name is :- {myinfo} </h2>
+        </>
+    )
+
+}
+
+export default topics;

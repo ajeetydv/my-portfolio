@@ -1,0 +1,197 @@
+[
+  {
+    "id": 1,
+    "slug": "nextjs-basics",
+    "title": "Next.js Basics",
+    "description": "Learn fundamentals of Next.js",
+    "content": "Full content of Next.js...",
+    "category": "Next.js",
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 2,
+    "slug": "nextjs-basics-dynamic-routes",
+    "title": "Dyamcic Routing Next.js Basics",
+    "description": "Dyamcic Routing of Next.js",
+    "content": "Full content of Dyamcic Routing Next.js...",
+    "category": "Next.js",
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 3,
+    "slug": "nextjs-basics-searchparams",
+    "title": "Search Params Next.js Basics",
+    "description": "Search Params of Next.js",
+    "content": "Full content of Search Params Next.js...",
+    "category": "Next.js",
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 4,
+    "slug": "nextjs-query-filter",
+    "title": "Query, Filter, Pagination and Serarch in Next.js Basics",
+    "description": "Query, Filter, Pagination and Serarch Next.js",
+    "content": "Full content of Query Routing Next.js...",
+    "category": "Next.js",
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 5,
+    "slug": "Wordpress-custom-post",
+    "title": "WordPress Custom Post Development",
+    "description": "WP Custom Post requires the wp function request ",
+    "content": "Full content of WordPress...",
+    "category": "WordPress"
+  },
+  {
+    "id": 6,
+    "slug": "gen-ai",
+    "title": "Gen AI ",
+    "description": "Gen AI Course",
+    "content": "This will describe each and every concepts",
+    "category": "AI"
+  },
+  {
+    "id": 7,
+    "slug": "gen-ai",
+    "title": "www Ai",
+    "description": "efdf defefef fefefef efefefefe efefe",
+    "content": "fdfd",
+    "category": "AI"
+  },
+  {
+    "id": 9,
+    "slug": "new-post",
+    "title": "new post article",
+    "description": "best article will land here as demo",
+    "content": "best article will land here as demo",
+    "category": "New Posts",
+    "image": "/uploads/1774796730725-learners1.png"
+  },
+  {
+    "id": 9,
+    "slug": "new-post",
+    "title": "new post article",
+    "description": "best article will land here as demo",
+    "content": "best article will land here as demo",
+    "category": "New Posts",
+    "image": "/uploads/1774797279185-learners1.png"
+  },
+  {
+    "id": 20,
+    "slug": "my-metor",
+    "title": "ssss  sdds sdsdsd sdsds ds",
+    "description": "new india sdd dsd sddsd sdsd",
+    "content": "dns dhds dsdsd cddcd bbbggb wwqw",
+    "category": "new India",
+    "image": "https://res.cloudinary.com/dgm7kec0b/image/upload/v1774815633/nextjs_uploads/edi8vp0lee916juw0k8f.jpg"
+  },
+  {
+    "id": 2,
+    "slug": "gen-ai",
+    "title": "sa cccc dddd",
+    "description": "dddd ccxc dded cdcdc",
+    "content": "ssds zxzxzx ewewe asasas sdsds fddf sdfdf",
+    "category": "AI",
+    "image": "https://res.cloudinary.com/dgm7kec0b/image/upload/v1774815948/aky_portfolio_uploads/xwclffevuf2h4xqqwrbt.jpg"
+  },
+  {
+    "id": 22,
+    "slug": "news-media",
+    "title": "Reupublic India News",
+    "description": "News Goind Trends rhese days are great",
+    "content": "News Goind Trends rhese days are great",
+    "category": "News Media",
+    "image": "https://res.cloudinary.com/dgm7kec0b/image/upload/v1774816744/aky_portfolio_uploads/obuhxtg4ioqxo1avqnwc.jpg"
+  },
+  {
+    "id": 9,
+    "slug": "new-wsas",
+    "title": "zsdsad sdsads sdasd",
+    "description": "sdasds aSada aDASD AdDSSD FDSFDF",
+    "content": "sdasds aSada aDASD AdDSSD FDSFDF",
+    "category": "AI",
+    "image": "https://res.cloudinary.com/dgm7kec0b/image/upload/v1774817329/aky_portfolio_uploads/ggunzxohbqiey3sn7zj3.png"
+  },
+  {
+    "id": 222,
+    "slug": "new-post",
+    "title": "sasa asasa cxcx cbvbv",
+    "description": "Most Likely Issue (Based on Experience)",
+    "content": "Most Likely Issue (Based on Experience)",
+    "category": "New Posts",
+    "image": "https://res.cloudinary.com/dgm7kec0b/image/upload/v1774817667/aky_portfolio_uploads/nqn0rnamggtq8g2rvrbi.png"
+  },
+  {
+    "id": 2,
+    "slug": "sasda-lklklk",
+    "title": "poat ifp",
+    "description": "<h2>Baba Ji</h2><ul><li><p>asdsdsdsdsd</p></li></ul><p></p>",
+    "content": "sdsdsdsd sdsdsd sdsds cxcxcxc xccxc",
+    "category": "News Media",
+    "image": "https://res.cloudinary.com/dgm7kec0b/image/upload/v1775036969/aky_portfolio_uploads/jl9xvfdbcbcgvd6kusea.jpg"
+  },
+  {
+    "id": 44,
+    "slug": "fin-test",
+    "title": "snew dsasd dfdf",
+    "description": "<h2>daffdsfsd</h2><ol><li><p>asadsd</p></li><li><p><strong>sdasdasdasf</strong></p></li><li><p></p><img></li></ol><p></p>",
+    "content": "ADSADSADS SDAASFS SAFASFAS",
+    "category": "News Media",
+    "image": "https://res.cloudinary.com/dgm7kec0b/image/upload/v1775038810/aky_portfolio_uploads/lm2rpmj0jqhqdgdeurfg.jpg"
+  },
+  {
+    "id": 9,
+    "slug": "news-media",
+    "title": "asdasfas asfasfad",
+    "description": "<p><strong>asdasfad</strong></p><h2>dasfadf</h2><img src=\"https://res.cloudinary.com/dgm7kec0b/image/upload/v1775043009/tiptap_uploads/lsj2bs5jh1dawxzb2f1g.png\"><p></p>",
+    "content": "sdaasdas sadsad bvcb",
+    "category": "new India",
+    "image": "https://res.cloudinary.com/dgm7kec0b/image/upload/v1775043034/aky_portfolio_uploads/jzbdskdmwm2mp30ypkvk.jpg"
+  },
+  {
+    "id": 543,
+    "slug": "impo-trer",
+    "title": "dssd dgfg fgfg",
+    "description": "<p><strong>his </strong></p><p></p>",
+    "content": "my new ",
+    "category": "this will expland",
+    "image": "https://res.cloudinary.com/dgm7kec0b/image/upload/v1775044013/aky_portfolio_uploads/m0m6qcx8f6efoxtxx48o.jpg"
+  },
+  {
+    "id": 222,
+    "slug": "gen-ai",
+    "title": "new info must combine",
+    "description": "<img src=\"https://res.cloudinary.com/dgm7kec0b/image/upload/v1775044830/tiptap_uploads/ivmqg8pmuselp3oqm0zb.jpg\"><h2> new info must combine with images</h2><p>sahdsdhsffd dsafaf</p><p></p>",
+    "content": " new info must combine with images",
+    "category": "this will expland",
+    "image": "https://res.cloudinary.com/dgm7kec0b/image/upload/v1775044904/aky_portfolio_uploads/v2j70a9hsu3edoumihbg.png"
+  },
+  {
+    "id": 987,
+    "slug": "my-metor",
+    "title": "dasdsa safaf dfdf",
+    "description": "<img src=\"https://res.cloudinary.com/dgm7kec0b/image/upload/v1775045173/tiptap_uploads/etjnpdxa1lgnvoazswcr.jpg\"><p></p><h2>This my image for posting</h2><p>you wil get such images in future</p>",
+    "content": "best content pfos fsb",
+    "category": "this will expland",
+    "image": "https://res.cloudinary.com/dgm7kec0b/image/upload/v1775045235/aky_portfolio_uploads/asfxkci9lttoznsdaqbc.jpg"
+  },
+  {
+    "id": 222,
+    "slug": "news-media-with-meena",
+    "title": "best data we received",
+    "description": "<h2>This was started a year</h2><p>asnd you will see all assets</p><img src=\"https://res.cloudinary.com/dgm7kec0b/image/upload/v1775045496/tiptap_uploads/rzquhpzf5mjv5dzqcehw.jpg\"><p></p>",
+    "content": "all info must be a fillers",
+    "category": "new India",
+    "image": "https://res.cloudinary.com/dgm7kec0b/image/upload/v1775045529/aky_portfolio_uploads/fqf4dwcbrimuy4qjo1ex.jpg"
+  },
+  {
+    "id": 498,
+    "slug": "code-javas",
+    "title": "Code using javascript and typescript",
+    "description": "<pre><code class=\"language-typescriptreact\">const uploadImage = async (file: File) =&gt; {\r\n    const formData = new FormData();\r\n    formData.append(\"image\", file); // ✅ MUST MATCH API\r\n\r\n    const res = await fetch(\"/api/upload\", {\r\n        method: \"POST\",\r\n        body: formData,\r\n    });\r\n\r\n    const data = await res.json();\r\n\r\n    console.log(\"UPLOAD RESPONSE:\", data); // 🔥 DEBUG\r\n\r\n    if (!res.ok) {\r\n        throw new Error(data.message);\r\n    }\r\n\r\n    return data.url;\r\n};</code></pre><p></p><img src=\"https://res.cloudinary.com/dgm7kec0b/image/upload/v1775064771/tiptap_uploads/ngjtambftseaqxhkgl3h.png\"><p></p>",
+    "content": "this will be re;ated to seo",
+    "category": "codebyjs",
+    "image": "https://res.cloudinary.com/dgm7kec0b/image/upload/v1775064818/aky_portfolio_uploads/b1qtaft2yabhfiblgsky.png"
+  }
+]

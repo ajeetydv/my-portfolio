@@ -1,0 +1,111 @@
+"use client";
+
+import { useState, useMemo } from "react";
+import dynamic from "next/dynamic";
+
+
+
+
+export default function CreatePost({ value, onChange }: any) {
+
+    const ReactQuill = useMemo(
+    () =>
+      dynamic(() => import("react-quill"), {
+        ssr: false,
+      }),
+    []
+  );
+
+  const [form, setForm] = useState({
+    title: "",
+    slug: "",
+    category: "",
+    content: "",
+  });
+
+  const [errors, setErrors] = useState<any>({});
+
+  // Handle input change
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    setForm({ ...form, [e.target.name]: e.target.value });
+  };
+
+  // Handle editor change (HTML content)
+  const handleEditorChange = (value: string) => {
+    setForm({ ...form, content: value }); // HTML stored here
+  };
+
+  // Validation
+  const validate = () => {
+    let err: any = {};
+
+    if (!form.title) err.title = "Title is required";
+    if (!form.slug) err.slug = "Slug is required";
+    if (!form.category) err.category = "Category is required";
+    if (!form.content) err.content = "Content is required";
+
+    setErrors(err);
+    return Object.keys(err).length === 0;
+  };
+
+  // Submit
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+
+    if (!validate()) return;
+
+    const res = await fetch("/api/posts", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(form), // includes HTML content
+    });
+
+    const data = await res.json();
+    console.log(data);
+  };
+
+  return (
+    <form onSubmit={handleSubmit} className="p-6 space-y-4">
+      <input
+        type="text"
+        name="title"
+        placeholder="Title"
+        onChange={handleChange}
+        className="border p-2 w-full"
+      />
+      {errors.title && <p>{errors.title}</p>}
+
+      <input
+        type="text"
+        name="slug"
+        placeholder="Slug"
+        onChange={handleChange}
+        className="border p-2 w-full"
+      />
+      {errors.slug && <p>{errors.slug}</p>}
+
+      <input
+        type="text"
+        name="category"
+        placeholder="Category"
+        onChange={handleChange}
+        className="border p-2 w-full"
+      />
+      {errors.category && <p>{errors.category}</p>}
+
+      {/* Rich Text Editor */}
+      <div>
+        <ReactQuill value={value} onChange={onChange} />;
+        {errors.content && <p>{errors.content}</p>}
+      </div>
+
+      
+
+      <button type="submit" className="bg-blue-500 text-white p-2">
+        Submit
+      </button>
+    </form>
+  );
+}
